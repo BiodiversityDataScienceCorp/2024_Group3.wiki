@@ -6,5 +6,4 @@ Welcome to the 2024_Group3 wiki!
 
 [Fisher Presentation](https://docs.google.com/presentation/d/1GIrBP7mZY4G6Z5s_1UpFzxmqy1wcuwAXKGxOwY2bIHM/edit?usp=sharing) 
 
-[Natural History]
-(https://docs.google.com/document/d/1AGKIfD9AL-2zDx--R-bNVXvIdSNBtpMiDqq83oDzFhU/edit)
+[Natural History](https://docs.google.com/document/d/1AGKIfD9AL-2zDx--R-bNVXvIdSNBtpMiDqq83oDzFhU/edit)
